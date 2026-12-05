@@ -158,6 +158,11 @@
     {
       "history": [
         {
+          "version": "1.0.6",
+          "notes": "🚀 **¡NUEVA ACTUALIZACIÓN – MD Worship Playback V67!**\n\nDisfruta de una experiencia más profesional, fluida y optimizada para tus presentaciones en vivo.\n\n✨ **Novedades:**\n\n- Nueva pantalla de inicio profesional.\n- Precarga inteligente de multitracks.\n- Mejor reconocimiento de marcadores GUIDE.\n- Configuración personalizable de 6 a 16 pads.\n- Multitouch optimizado para dispositivos móviles.\n- Bancos de sonidos independientes.\n- Importación de sonidos personalizados.\n- Reproducción de pads con reducción del silencio inicial.\n- MD Sound Store renovada.\n- Mejoras visuales, de rendimiento y estabilidad.\n\n🎹 **Más control, mayor fluidez y una mejor experiencia musical.**\n\nMD Worship Playback | Professional Live Audio.",
+          "date": "2026-12-05T16:23:16.068Z"
+        },
+        {
           "version": "1.0.5",
           "notes": "🚀 **¡NUEVA ACTUALIZACIÓN – MD Worship Playback V67!**\n\nDisfruta de una experiencia más profesional, fluida y optimizada para tus presentaciones en vivo.\n\n✨ **Novedades:**\n\n- Nueva pantalla de inicio profesional.\n- Precarga inteligente de multitracks.\n- Mejor reconocimiento de marcadores GUIDE.\n- Configuración personalizable de 6 a 16 pads.\n- Multitouch optimizado para dispositivos móviles.\n- Bancos de sonidos independientes.\n- Importación de sonidos personalizados.\n- Reproducción de pads con reducción del silencio inicial.\n- MD Sound Store renovada.\n- Mejoras visuales, de rendimiento y estabilidad.\n\n🎹 **Más control, mayor fluidez y una mejor experiencia musical.**\n\nMD Worship Playback | Professional Live Audio.",
           "date": "2026-12-04T19:14:38.768Z"
@@ -191,12 +196,12 @@
       ],
       "id": "md-worship-playback",
       "name": "MD Worship Playback",
-      "version": "1.0.5",
+      "version": "1.0.6",
       "description": "WORSHIP PLAYBACK\n\nTus multitracks, pads y secuencias en un solo lugar.\n\nMD Worship Playback es un software diseñado especialmente para iglesias, ministerios de alabanza y músicos que buscan llevar sus presentaciones en vivo a otro nivel.\n\nDisfruta de una plataforma intuitiva y profesional que te permite controlar tus secuencias musicales sin necesidad de utilizar un DAW externo.\n\n**Características principales:**\n\n- Importación y reproducción de multitracks.\n- Creación y organización de setlists.\n- Mezclador con volumen, mute, solo y paneo independiente.\n- Cambio de tonalidad en tiempo real.\n- Navegación entre secciones musicales.\n- Pads ambientales con transiciones suaves.\n- Control remoto desde celulares mediante código QR.\n- Gestión de pistas de click y guía.\n- Exportación e importación de proyectos `.mdback`.\n- Interfaz moderna diseñada para presentaciones en vivo.\n\nTodo lo que tu equipo de alabanza necesita para una ejecución musical organizada, fluida y profesional.\n\nMÚSICO DIGITAL | Tecnología creada para músicos.",
       "notes": "🚀 **¡NUEVA ACTUALIZACIÓN – MD Worship Playback V67!**\n\nDisfruta de una experiencia más profesional, fluida y optimizada para tus presentaciones en vivo.\n\n✨ **Novedades:**\n\n- Nueva pantalla de inicio profesional.\n- Precarga inteligente de multitracks.\n- Mejor reconocimiento de marcadores GUIDE.\n- Configuración personalizable de 6 a 16 pads.\n- Multitouch optimizado para dispositivos móviles.\n- Bancos de sonidos independientes.\n- Importación de sonidos personalizados.\n- Reproducción de pads con reducción del silencio inicial.\n- MD Sound Store renovada.\n- Mejoras visuales, de rendimiento y estabilidad.\n\n🎹 **Más control, mayor fluidez y una mejor experiencia musical.**\n\nMD Worship Playback | Professional Live Audio.",
-      "url": "https://github.com/erickamoreno030122-lab/MD-PANEL-DISTRIBUTION/releases/download/md-worship-playback-v1.0.5/md-worship-playback-1.0.5.exe",
+      "url": "https://github.com/erickamoreno030122-lab/MD-PANEL-DISTRIBUTION/releases/download/md-worship-playback-v1.0.6/md-worship-playback-1.0.6.exe",
       "cover": "https://github.com/erickamoreno030122-lab/MD-PANEL-DISTRIBUTION/releases/download/md-worship-playback-v1.0.0-1795554971993/cover.png",
-      "sha256": "f18b7034e0dbe286c630c897336e69e803dae32f2712ae7106d3ba4d947724d4",
+      "sha256": "b61610ac6b889ac563418c3e62afc211e3f20e1df05185af6e5f00321c02f79e",
       "platform": "windows"
     }
   ]
